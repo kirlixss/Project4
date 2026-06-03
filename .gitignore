@@ -1,0 +1,5 @@
+__pucache__/
+*.pyc
+dist/
+build/
+*.spec
